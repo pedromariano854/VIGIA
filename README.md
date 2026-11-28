@@ -74,6 +74,3 @@ src/
 - Planos Free e Premium.
 - Redesenho do dashboard: tabela de assinaturas, próximas cobranças com selos de urgência e gráficos de rosca e de área.
 
-## Licença
-
-Defina a licença do projeto antes de publicar (por exemplo, MIT).
