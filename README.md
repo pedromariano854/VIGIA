@@ -28,7 +28,7 @@ VIGIA é um painel de gerenciamento de assinaturas que ajuda você a acompanhar 
 Requisitos: Node.js 20 ou superior.
 
 ```bash
-git clone https://github.com/SEU-USUARIO/vigia.git
+git clone https://github.com/pedro-mariano854/vigia.git
 cd vigia
 npm install
 npm run dev
